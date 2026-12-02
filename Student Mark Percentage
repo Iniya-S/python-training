@@ -1,0 +1,4 @@
+mark_obtained=int(input())
+total=int(input())
+percentage=(mark_obtained/total)*100
+print(f"Percentage:{percentage:.2f}") 
