@@ -1,0 +1,6 @@
+l=float(input())
+w=float(input())
+a=l*w
+p=2*(l+w)
+print(f"Area={a:.2f}")
+print(f"Perimeter={p:.2f}")
