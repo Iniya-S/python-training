@@ -1,0 +1,12 @@
+s=int(input())
+l=int(input())
+w=int(input())
+r=int(input())
+base=int(input())
+side1=int(input())
+side2=int(input())
+circle=3.14*2*r
+print(4*s)
+print(2*(l+w))
+print(f"{circle:.2f}")
+print(side1+base+side2)
