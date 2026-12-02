@@ -1,0 +1,3 @@
+n=int(input())
+if 0<=n<=127:
+  print(chr(n))
