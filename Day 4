@@ -1,0 +1,125 @@
+1.Count the Number of Digits
+
+num=abs(int(input()))
+count=0
+if num==0:
+  print("1")
+else:
+  while num>0:
+    num=num//10
+    count=count+1
+  print(count)
+
+Input 1:
+90876
+Output 1:
+5
+Input 2:
+-4562
+Output 2:
+4
+
+2.Sum of Even and Odd Digits
+
+n=abs(int(input()))
+even=odd=0
+while n>0:
+  digit=n%10
+  if digit%2==0:
+    even=even+digit
+  else:
+    odd=odd+digit
+  n=n//10
+print(f"Sum of even digits={even}")
+print(f"Sum of odd digits={odd}")
+
+Input:
+583246
+Output:
+Sum of even digits=20
+Sum of odd digits=8
+
+3.Find the Smallest Digit
+
+num=abs(int(input()))
+small=num%10
+num=num//10
+while num>0:
+  digit=num%10
+  if digit<small:
+    small=digit
+  num=num//10
+print(small)
+
+Input:
+583925
+Output:
+2
+
+4.Find the Second Largest Digit
+
+num=abs(int(input()))
+maxval=secmax=-1
+if num==0:
+  print("-1")
+else:
+  while num>0:
+    digit=num%10
+    if digit>maxval:
+      secmax=maxval
+      maxval=digit
+    elif digit<maxval and digit>secmax:
+      secmax=digit
+    num=num//10
+  print(secmax)
+
+Input:
+583925
+
+Output:
+8
+
+5.Reverse Number
+
+num=int(input())
+sign=1
+if num<0 :
+  sign=-1
+num=abs(num)
+rev=0
+while num>0 :
+  digit=num%10
+  rev=rev*10+digit
+  num=num//10
+  
+print(rev*sign)
+
+Input: 12345
+Output: 54321
+
+Input: -1200
+Output: -21
+
+Input: 0
+Output: 0
+
+
+6.Palindrome Integer
+
+num=int(input())
+temp=num
+rev=0
+while num>0:
+  digit=num%10
+  rev=rev*10+digit
+  num=num//10
+print("YES" if temp==rev else "NO")
+
+Input: 1221 → Output: YES
+Input: 123 → Output: NO
+Input: -121 → Output: NO
+
+
+
+
+
