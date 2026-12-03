@@ -1,0 +1,362 @@
+1. Online Shopping Discount System
+
+pur=int(input())
+if pur>10000:
+  dis=pur*0.2
+elif pur>=5000:
+  dis=pur*0.1
+elif pur>=2000:
+  dis=pur*0.05
+else:
+  dis=0
+final=pur-dis
+print(f"Discount Amount: {dis:.2f}")
+print(f"Final Bill: {final:.2f}")
+    
+Input:
+12000
+Output:
+Discount Amount: 2400.00
+Final Bill: 9600.00
+
+2. Student Grade Calculation
+
+sub1=int(input())
+sub2=int(input())
+sub3=int(input())
+sub4=int(input())
+sub5=int(input())
+total=sub1+sub2+sub3+sub4+sub5 
+avg=total/5
+print(f"Total Marks: {total}")
+print(f"Average Marks: {avg:.2f}")
+if avg>=90 and avg<=100:
+  print("Grade: A")
+elif avg>=80 and avg<=89:
+  print("Grade: B")
+elif avg>=70 and avg<=79:
+  print("Grade: C")
+elif avg>=60 and avg<=69:
+  print("Grade: D")
+elif avg>=50 and avg<=59:
+  print("Grade: E")
+else:
+  print("Grade: Fail")
+
+Input:
+95
+92
+88
+90
+85
+
+Output:
+Total Marks: 450
+Average Marks: 90.00
+Grade: A
+
+3. ATM Withdrawal System
+
+acc_bal=int(input())
+with_amt=int(input())
+rem=acc_bal-with_amt
+if with_amt<=0:
+  print("Invalid withdrawal amount")
+elif(with_amt%100!=0):
+  print("Withdrawal amount must be a multiple of 100")
+elif(with_amt>acc_bal):
+  print("Insufficient balance")
+elif(rem<1000):
+  print("Minimum balance of Rs. 1000 must be maintained")
+else:
+  print(f"Remaining Balance: {rem}")
+
+Input
+5000
+2000
+
+Output
+Remaining Balance: 3000
+
+4. Electricity Bill Calculation
+
+n=int(input())
+if n<=100:
+  unit=n*2
+  print(f"Electricity Bill: Rs. {unit}")
+elif n<=200:
+  unit=(200)+(n-100)*3
+  print(f"Electricity Bill: Rs. {unit}")
+elif n<=300:
+  unit=(200+300)+(n-200)*5
+  print(f"Electricity Bill: Rs. {unit}")
+else:
+  unit=(200+300+500)+(n-300)*7
+  print(f"Electricity Bill: Rs. {unit}")
+
+Input
+250
+
+Output
+Electricity Bill: Rs. 750
+
+5. Employee Bonus Calculation
+
+sal=int(input())
+exp=int(input())
+if exp>10:
+  bonus=sal*0.2
+  final=sal+bonus
+  print(f"Bonus: Rs. {bonus:.1f}")
+  print(f"Final Salary: Rs. {final:.1f}")
+elif exp>=6:
+  bonus=sal*0.15
+  final=sal+bonus
+  print(f"Bonus: Rs. {bonus:.1f}")
+  print(f"Final Salary: Rs. {final:.1f}")
+elif exp>=3:
+  bonus=sal*0.1
+  final=sal+bonus
+  print(f"Bonus: Rs. {bonus:.1f}")
+  print(f"Final Salary: Rs. {final:.1f}")
+else:
+  bonus=sal*0.05
+  final=sal+bonus
+  print(f"Bonus: Rs. {bonus:.1f}")
+  print(f"Final Salary: Rs. {final:.1f}")
+
+Input
+30000
+12
+
+Output
+Bonus: Rs. 6000.0
+Final Salary: Rs. 36000.0
+
+6. Movie Ticket Booking
+
+age=int(input())
+price=int(input())
+if age<12:
+  dis=price*0.5
+  ticket=price-dis
+  print(f"Discount: Rs. {dis:.1f}")
+  print(f"Final Ticket Price: Rs. {ticket:.1f}")
+elif age<=25:
+  dis=price*0.2
+  ticket=price-dis
+  print(f"Discount: Rs. {dis:.1f}")
+  print(f"Final Ticket Price: Rs. {ticket:.1f}")
+elif age<=59:
+  dis=0
+  ticket=price-dis
+  print(f"Discount: Rs. {dis:.1f}")
+  print(f"Final Ticket Price: Rs. {ticket:.1f}")
+else:
+  dis=price*0.3
+  ticket=price-dis
+  print(f"Discount: Rs. {dis:.1f}")
+  print(f"Final Ticket Price: Rs. {ticket:.1f}")
+
+Input
+30
+600
+
+Output
+Discount: Rs. 0.0
+Final Ticket Price: Rs. 600.0
+
+
+7. Leap Year Identification
+
+year=int(input())
+if year%400==0 or (year%4==0 and year%100!=0):
+    print("Leap Year")
+else:
+    print("Not a Leap Year")
+
+Input
+2024
+  
+Output
+Leap Year
+
+8. Traffic Signal Management
+
+colour=input()
+value=colour
+if value=='Red':
+  print("Stop")
+elif value=='Yellow':
+  print("Get Ready")
+elif value=='Green':
+  print("Go")
+else:
+  print("Invalid signal")
+
+Input
+Red           
+Output
+Stop
+
+9. Employee Attendance Eligibility
+
+wor_days=int(input())
+emp_pre=int(input())
+att=(emp_pre/wor_days)*100
+if att>=95:
+  print(f"Attendance Percentage: {att:.2f}%")
+  print("Excellent Attendance")
+elif att>=85:
+  print(f"Attendance Percentage: {att:.2f}%")
+  print("Good Attendance")
+elif att>=75:
+  print(f"Attendance Percentage: {att:.2f}%")
+  print("Eligible for Examination")
+else:
+  print(f"Attendance Percentage: {att:.2f}%")
+  print("Not Eligible")
+
+nput
+100
+96
+Output
+Attendance Percentage: 96.00%
+Excellent Attendance
+
+
+10. Bank Interest Calculation
+
+amount=int(input())
+if amount>500000:
+  interest=amount*0.08
+  maturity=amount+interest
+  print(f"Annual Interest: Rs. {interest:.2f}")
+  print(f"Maturity Amount: Rs. {maturity:.2f}")
+elif amount>=200000:
+  interest=amount*0.06
+  maturity=amount+interest
+  print(f"Annual Interest: Rs. {interest:.2f}")
+  print(f"Maturity Amount: Rs. {maturity:.2f}")
+elif amount>=50000:
+  interest=amount*0.04
+  maturity=amount+interest
+  print(f"Annual Interest: Rs. {interest:.2f}")
+  print(f"Maturity Amount: Rs. {maturity:.2f}")
+else:
+  interest=amount*0.02
+  maturity=amount+interest
+  print(f"Annual Interest: Rs. {interest:.2f}")
+  print(f"Maturity Amount: Rs. {maturity:.2f}")
+
+Input
+600000
+Output
+Annual Interest: Rs. 48000.00
+Maturity Amount: Rs. 648000.00
+
+11. Number Classification
+
+num=int(input())
+if num==0:
+  print("Zero")
+  print("Even")
+else:
+  if num>0:
+    print("Positive")
+  else:
+    print("Negative")
+  if(num%2==0):
+    print("Even")
+  else:
+    print("Odd")
+
+Input:
+25
+
+Output:
+Positive
+Odd
+
+12. Water Tank Monitoring
+
+num=int(input())
+if num<=0:
+  print("Empty Tank")
+elif num<=25:
+  print("Low Water")
+elif num<=75:
+  print("Medium Water")
+elif num<=99:
+  print("High Water")
+else:
+  print("Tank Full")
+
+Input:
+0
+Output:
+Empty Tank
+
+
+13. Mobile Recharge Plan Selection
+
+plan=int(input())
+if plan==1:
+  print("Plan Price: Rs. 199")
+  print("Daily Data: 1 GB/day")
+  print("Validity: 28 days")
+elif plan==2:
+  print("Plan Price: Rs. 299")
+  print("Daily Data: 2 GB/day")
+  print("Validity: 28 days")
+elif plan==3:
+  print("Plan Price: Rs. 499")
+  print("Daily Data: 3 GB/day")
+  print("Validity: 56 days")
+else:
+  print("Invalid Plan")
+
+Input:
+1
+
+Output:
+Plan Price: Rs. 199
+Daily Data: 1 GB/day
+Validity: 28 days
+
+14. Parking Fee Calculation
+
+hour=int(input())
+if hour<=2:
+  fee=hour*30
+elif hour<=5:
+  fee=(2*30)+(hour-2)*50
+else:
+  fee=(2*30)+(3*50)+(hour-5)*40
+print("Parking Fee: Rs.",fee)
+
+Input:
+2
+
+Output:
+Parking Fee: Rs. 60
+
+15. Insurance Eligibility
+
+age=int(input())
+if age<=18:
+  print("Not Eligible")
+elif age<=30:
+  print("Premium: Rs. 5000")
+elif age<=45:
+  print("Premium: Rs. 7000")
+elif age<=60:
+  print("Premium: Rs. 10000")
+else:
+  print("Not Eligible")
+
+Input:
+25
+
+Output:
+Premium: Rs. 5000
