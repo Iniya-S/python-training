@@ -270,3 +270,49 @@ Input:
 
 Output:
 1 2 3 4 5
+
+13.Given a list of integers and a target integer, remove every occurrence of the target while keeping the remaining elements in their original order.
+
+code:
+size=int(input())
+li=list(map(int,input().split()))
+element=int(input())
+list2=[]
+for i in li:
+  if element!=i:
+    list2.append(i)
+print(*list2)
+
+Input:
+6
+2 3 2 4 2 5
+2
+
+Output:
+3 4 5
+
+14.Given a list of integers, separate the positive numbers from the negative numbers.
+Keep the original order within each group. Ignore zeros.
+
+code:
+
+size=int(input())
+li=list(map(int,input().split()))
+pos=[]
+neg=[]
+for i in li:
+  if i>0:
+    pos.append(i)
+  elif i<0:
+    neg.append(i)
+print(*pos)
+print(*neg)
+
+Input:
+6
+4 -2 0 7 -5 -1
+
+Output:
+4 7
+-2 -5 -1
+
